@@ -8,6 +8,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    background: linear-gradient(to right, #8ab0da, #007bff);
 }
 .container{
     border: 1px transparent black;
@@ -15,6 +16,7 @@ body{
     text-align: center;
     margin-top: 200px;
     box-shadow: 0px 0px 10px  rgba(0, 0, 0, 0.2);
+    background-color: aliceblue;
 }
 h3{
     color: rgb(108, 107, 107);
